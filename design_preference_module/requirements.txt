@@ -1,0 +1,18 @@
+# 디자인 선호도 모듈 - 필요 라이브러리
+# 설치 방법: pip install -r requirements.txt
+
+# 이미지 처리
+Pillow>=10.0.0          # 이미지 리사이즈, 자르기, 기본 처리
+imagehash>=4.3.1        # 이미지 중복 판별 (pHash, dHash)
+
+# 환경 변수 (API 키 관리)
+python-dotenv>=1.0.0    # .env 파일 읽기
+
+# LLM API (현재 테스트 대상 4개)
+google-generativeai>=0.8.0   # Gemini
+anthropic>=0.40.0            # Claude
+openai>=1.50.0               # GPT
+# xai-grok                   # Grok (패키지명 확정 후 추가)
+
+# 데이터 처리
+numpy>=1.24.0
